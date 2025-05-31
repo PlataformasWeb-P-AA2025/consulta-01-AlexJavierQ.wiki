@@ -1,3 +1,4 @@
+
 # 📘 Wiki: Instalación de MongoDB
 
 ## 🔍 ¿Qué es MongoDB?
@@ -47,3 +48,39 @@ Entre sus principales características se encuentran:
 
    ```bash
    mongod --version
+   ```
+
+   Si ves la versión de MongoDB, todo está correcto.
+
+---
+
+## 🖼️ Imágenes de Apoyo
+
+> Puedes subir estas imágenes a tu repositorio en una carpeta `img/` y actualizar las rutas.
+
+- ![Paso 1: Selección de versión](img/seleccion-version.png)
+- ![Paso 2: Instalador - Complete](img/instalador-complete.png)
+- ![Paso 3: Servicio](img/instalar-como-servicio.png)
+- ![Paso 4: Verificación](img/verificacion-version.png)
+
+---
+
+## 🛠️ MongoDB Shell y Compass
+
+Después de la instalación tendrás disponibles:
+
+- **mongosh**: Consola interactiva para conectarte y trabajar con tu base de datos.
+- **MongoDB Compass** (opcional): Interfaz visual para manejar bases de datos, colecciones y realizar consultas sin usar comandos.
+
+---
+
+## 📚 Bibliografía
+
+- MongoDB Manual: [https://www.mongodb.com/docs/manual/](https://www.mongodb.com/docs/manual/)
+- Documentación oficial de instalación: [https://www.mongodb.com/docs/manual/installation/](https://www.mongodb.com/docs/manual/installation/)
+- Video tutorial en español: [https://www.youtube.com/watch?v=ZEmKIOdFYuQ](https://www.youtube.com/watch?v=ZEmKIOdFYuQ)
+- Blog oficial MongoDB: [https://www.mongodb.com/blog](https://www.mongodb.com/blog)
+
+---
+
+> ✍️ Autor: Alex Quishpe 
