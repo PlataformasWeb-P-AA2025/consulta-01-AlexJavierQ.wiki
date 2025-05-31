@@ -27,6 +27,8 @@ Entre sus principales características se encuentran:
 1. **Ir al sitio oficial de MongoDB:**
 
    👉 [https://www.mongodb.com/try/download/community](https://www.mongodb.com/try/download/community)
+![image](https://github.com/user-attachments/assets/fef48d15-76dd-4c72-921b-44808bfd09f8)
+
 
 2. **Seleccionar versión y sistema operativo:**
 
@@ -50,18 +52,7 @@ Entre sus principales características se encuentran:
    mongod --version
    ```
 
-   Si ves la versión de MongoDB, todo está correcto.
-
----
-
-## 🖼️ Imágenes de Apoyo
-
-> Puedes subir estas imágenes a tu repositorio en una carpeta `img/` y actualizar las rutas.
-
-- ![Paso 1: Selección de versión](img/seleccion-version.png)
-- ![Paso 2: Instalador - Complete](img/instalador-complete.png)
-- ![Paso 3: Servicio](img/instalar-como-servicio.png)
-- ![Paso 4: Verificación](img/verificacion-version.png)
+   Si se observa la versión de MongoDB, todo está correcto.
 
 ---
 
